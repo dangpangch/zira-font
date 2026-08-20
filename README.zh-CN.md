@@ -2,7 +2,7 @@
 
 基于 [Iosevka](https://github.com/be5invis/Iosevka) 构建的派生字体：**Zira Mono**、**Zira Sans**、**Zira Serif**。
 
-[English](README.md)
+[English](README.md) · [发布指南](docs/RELEASING.zh-CN.md)
 
 ## 网页引用（jsDelivr）
 

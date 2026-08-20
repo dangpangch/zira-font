@@ -2,7 +2,7 @@
 
 Custom fonts built from [Iosevka](https://github.com/be5invis/Iosevka): **Zira Mono**, **Zira Sans**, **Zira Serif**.
 
-[中文版](README.zh-CN.md)
+[中文版](README.zh-CN.md) · [Releasing](docs/RELEASING.md)
 
 ## Web Usage (jsDelivr)
 
