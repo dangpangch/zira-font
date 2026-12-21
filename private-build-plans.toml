@@ -1,3 +1,6 @@
+# Zira Mono / Zira Sans follow Zed's Iosevka build plan (ss08 + design
+# overrides), with variant names adapted to Iosevka v34.8.0.
+
 [buildPlans.ZiraMono]
 family = "Zira Mono"
 spacing = "normal"
@@ -6,7 +9,7 @@ noCvSs = true
 exportGlyphNames = false
 
 [buildPlans.ZiraMono.variants]
-inherits = "ss05"
+inherits = "ss08"
 
 [buildPlans.ZiraMono.variants.design]
 four = "semi-open-serifless"
@@ -15,26 +18,12 @@ seven = "straight-serifed"
 eight = "two-circles"
 nine = "straight-bar"
 zero = "slashed"
-capital-d = "standard-serifless"
-capital-g = "toothless-corner-serifless-hooked"
-capital-k = "symmetric-touching-serifless"
-capital-l = "serifless"
-capital-m = "hanging-serifless"
 capital-n = "standard-serifless"
-capital-q = "curly-tailed"
-capital-w = "straight-serifless"
+capital-w = "curly-serifless"
 capital-x = "straight-serifless"
-a = "double-storey-flat-bottom-serifless"
-f = "serifless"
-g = "single-storey-serifless"
-h = "straight-serifless"
-j = "flat-hook-serifless"
-l = "flat-tailed"
-r = "serifless"
-t = "bent-hook-short-neck"
-x = "straight-serifless"
+g = "double-storey"
+x = "curly-serifless"
 y = "straight-turn-serifless"
-z = "straight-serifless-with-horizontal-crossbar"
 eszet = "sulzbacher-descending-serifless"
 asterisk = "penta-high"
 underscore = "above-baseline"
@@ -42,11 +31,11 @@ caret = "medium"
 paren = "normal"
 brace = "curly"
 number-sign = "slanted"
-ampersand = "et-flat-bottom"
+ampersand = "closed"
 dollar = "open"
 percent = "rings-continuous-slash"
 bar = "force-upright"
-question = "corner-flat-hooked"
+question = "corner"
 
 [buildPlans.ZiraMono.weights.Regular]
 shape = 400
@@ -79,46 +68,33 @@ noCvSs = true
 exportGlyphNames = false
 
 [buildPlans.ZiraSans.variants]
-inherits = "ss05"
+inherits = "ss08"
 
 [buildPlans.ZiraSans.variants.design]
 four = "semi-open-serifless"
 five = "upright-arched-serifless"
-six = "closed-contour"
-seven = "straight-serifless"
+seven = "straight-serifed"
 eight = "two-circles"
 nine = "straight-bar"
 zero = "slashed"
-capital-j = "serifed"
-capital-l = "serifless"
-capital-m = "hanging-serifless"
 capital-n = "standard-serifless"
-capital-q = "crossing-curly-tailed"
-capital-w = "straight-serifless"
+capital-w = "curly-serifless"
 capital-x = "straight-serifless"
-a = "double-storey-serifless"
-b = "toothed-serifless"
-e = "rounded"
-f = "serifless"
-g = "double-storey-open"
-j = "serifed"
-l = "serifed-flat-tailed"
-r = "serifless"
-x = "straight-serifless"
-y = "cursive-flat-hook-serifless"
-z = "straight-serifless-with-crossbar"
+g = "double-storey"
+x = "curly-serifless"
+y = "straight-turn-serifless"
 eszet = "sulzbacher-descending-serifless"
 asterisk = "penta-high"
-underscore = "high"
-caret = "high"
+underscore = "above-baseline"
+caret = "medium"
 paren = "normal"
 brace = "curly"
 number-sign = "slanted"
-ampersand = "upper-open"
+ampersand = "closed"
 dollar = "open"
 percent = "rings-continuous-slash"
-bar = "natural-slope"
-question = "smooth"
+bar = "force-upright"
+question = "corner"
 
 [buildPlans.ZiraSans.weights.Regular]
 shape = 400
